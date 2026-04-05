@@ -1,0 +1,35 @@
+# Local development profile — minimal dependencies, no Kafka needed
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bankingdb
+    username: postgres
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  kafka:
+    bootstrap-servers: localhost:9092
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration
+
+jwt:
+  secret: local-dev-secret-key-that-is-long-enough-for-hmac-sha256-algorithm
+  expiration: 86400000
+  refresh-expiration: 604800000
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.bank: DEBUG
+    org.springframework.security: DEBUG

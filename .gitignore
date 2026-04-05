@@ -1,0 +1,27 @@
+# Build output
+banking-backend/target/
+
+# Maven wrapper jar
+banking-backend/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Kiro
+.kiro/
+
+# Environment files (secrets)
+.env
+banking-backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# jqwik
+banking-backend/.jqwik-database
+
+# Logs
+*.log
