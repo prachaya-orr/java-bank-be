@@ -1,5 +1,3 @@
-version: '3.8'
-
 # Lightweight compose for local development — infra only, no app container
 services:
   postgres:
